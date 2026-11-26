@@ -1,0 +1,35 @@
+data:
+  raw_dir: "data/raw"
+  processed_dir: "data/processed"
+  train_file: "Train_Dst_NoAuction_DecPre_CF_7.txt"
+  test_files:
+    - "Test_Dst_NoAuction_DecPre_CF_7.txt"
+    - "Test_Dst_NoAuction_DecPre_CF_8.txt"
+    - "Test_Dst_NoAuction_DecPre_CF_9.txt"
+  window_size: 100
+  num_features: 40
+  num_classes: 3
+  # FI-2010 horizon indices: 0 -> k=10, 1 -> k=20, 2 -> k=30, 3 -> k=50, 4 -> k=100
+  horizon_idx: 0
+  val_split: 0.2
+  batch_size: 64
+  num_workers: 4
+
+model:
+  d_model: 64
+  num_heads: 4
+  num_layers: 2
+  dropout: 0.1
+  spatial_decay_gamma: 0.1
+
+physics:
+  lambda_phys: 0.05
+  wall_quantile: 0.80
+
+training:
+  epochs: 30
+  lr: 0.0001
+  weight_decay: 0.0001
+  clip_grad_norm: 1.0
+  device: "cuda"
+  mixed_precision: true

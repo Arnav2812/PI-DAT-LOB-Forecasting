@@ -1,0 +1,53 @@
+# Virtual Environments
+venv/
+.venv/
+env/
+ENV/
+
+# Python Bytecode & Caches
+__pycache__/
+*.py[cod]
+*$py.class
+*.so
+.Python
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+*.egg-info/
+dist/
+build/
+
+# Large FI-2010 Raw & Processed Datasets
+data/raw/*.txt
+data/raw/*.csv
+data/raw/*.zip
+data/processed/*.npz
+data/processed/*.npy
+data/processed/*.pt
+data/processed/*.h5
+
+# Heavy PyTorch Model Weights (Keep figures and LaTeX logs tracked)
+outputs/checkpoints/*.pt
+outputs/checkpoints/*.pth
+outputs/checkpoints/*.ckpt
+*.onnx
+
+# Jupyter / Logs
+.ipynb_checkpoints/
+*.log
+
+# IDE & OS Metadata
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+desktop.ini
+
+# LaTeX Build Artifacts (if paper sources are added)
+*.aux
+*.bbl
+*.blg
+*.fdb_latexmk
+*.fls
+*.out
+*.synctex.gz

@@ -1,0 +1,14 @@
+\begin{table}[htbp]
+\centering
+\caption{Performance Comparison and Microstructural Ablation on FI-2010 Benchmark ($k=10$)}
+\label{tab:lob_results}
+\begin{tabular}{lccccc}
+\hline
+\textbf{Architecture} & \textbf{Accuracy (\%)} & \textbf{Macro-F1} & \textbf{Cohen's $\kappa$} & \textbf{MVR (\%)} & \textbf{Latency (ms)} \\
+\hline
+Vanilla Transformer & 63.38 & 0.2586 & 0.0000 & 0.00 & 10.84 \\
+PI-DAT (Mask Only) & 68.80 & 0.5115 & 0.2942 & 4.26 & 19.59 \\
+\textbf{PI-DAT (Proposed Full)} & 69.75 & 0.5261 & 0.3142 & 3.78 & 20.05 \\
+\hline
+\end{tabular}
+\end{table}
